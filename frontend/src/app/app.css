@@ -1,0 +1,5 @@
+.container { max-width: 720px; margin: 40px auto; padding: 24px; font-family: Arial, sans-serif; color: #19304a; }
+h1 { color: #17659a; }
+button { background: #17659a; color: #fff; border: 0; border-radius: 6px; padding: 12px 20px; cursor: pointer; font-size: 15px; }
+button:hover { background: #12507c; }
+.response { margin-top: 20px; background: #edf6fc; border: 1px solid #d9e4ee; padding: 16px; border-radius: 8px; }
